@@ -1,4 +1,4 @@
-# din5008
+# py_doc
 
 Python-Package zum Erzeugen **offizieller Geschäftsdokumente** als PDF nach
 **DIN 5008 – Form A und Form B**:
@@ -13,8 +13,8 @@ getestet. Form A (kleiner/kein Briefkopf, Anschriftfeld bei 27 mm) und Form B
 (großer Briefkopf, Anschriftfeld bei 45 mm) sind jeweils implementiert.
 
 ```python
-from din5008 import Form
-from din5008.documents import Invoice, InvoiceItem
+from py_doc import Form
+from py_doc.documents import Invoice, InvoiceItem
 # ... Absender/Empfänger/Positionen füllen ...
 pdf_bytes = invoice.render(form=Form.B)
 open("rechnung.pdf", "wb").write(pdf_bytes)

@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "din5008"
+name = "py-doc"
 version = "0.1.0"
 description = "Offizielle Dokumente (Rechnung, Angebot, Vertrag, Zahlungserinnerung) als PDF nach DIN 5008 Form A & B."
 requires-python = ">=3.11"

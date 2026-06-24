@@ -1,4 +1,4 @@
-from din5008.geometry import (
+from py_doc.geometry import (
     PAGE_HEIGHT_MM,
     Form,
     geometry_for,
