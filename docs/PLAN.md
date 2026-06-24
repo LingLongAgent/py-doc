@@ -3,7 +3,7 @@
 Ziel: einsatzbereites Package bis heute 21:00 — getestet.
 
 - [x] Geometrie-Kern: DIN-5008-Maße Form A & B (Anschriftfeld, Falzmarken, Lochmarke, mm/pt). Tests.
-- [ ] Datenmodell: Address/Party, LineItem, Money/USt, Dokument-Metadaten (Datum, Nummer, Betreff). Tests.
+- [x] Datenmodell: Address/Party, LineItem, Money/USt, Dokument-Metadaten (Datum, Nummer, Betreff). Tests.
 - [ ] Renderer: ReportLab-Letter-Layout (Anschriftfeld, Rücksendeangabe, Informationsblock rechts, Falz-/Lochmarken, Betreff, Fließtext, Fußzeile) für Form A & B.
 - [ ] Rechnung: Positions-Tabelle + Netto/USt/Brutto + Zahlungsziel. Tests (Textextraktion + Summen).
 - [ ] Angebot: Positionen + Gültigkeit. Tests.
